@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ff8a55"/>
+      <stop offset="1" stop-color="#e8572a"/>
+    </linearGradient>
+    <linearGradient id="shell" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#33302c"/>
+      <stop offset="1" stop-color="#1f1d1a"/>
+    </linearGradient>
+    <linearGradient id="gloss" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.16"/>
+      <stop offset="0.5" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="label">
+      <rect x="18" y="14" width="204" height="84" rx="7"/>
+    </clipPath>
+  </defs>
+  <!-- The background fills the canvas, with no margin and square corners: macOS rounds them. -->
+  <rect width="1024" height="1024" fill="url(#background)"/>
+  <!-- What it draws was made for a shape 824 wide, so it grows to fill the canvas. -->
+  <g transform="translate(512 512) scale(1.2) translate(-512 -512)">
+  <!-- The cassette is the drawing of the application's frontend, FrontendSource/src/components/CassetteArt.svelte, in
+       its colours, scaled from its 240 by 152 to 640 wide, with a shadow under it. -->
+  <rect x="198" y="332" width="624" height="394" rx="35" fill="#5a1e08" fill-opacity="0.4"/>
+  <g transform="translate(192 306) scale(2.6667)">
+    <rect x="3" y="3" width="234" height="146" rx="13" fill="url(#shell)"/>
+    <rect x="3" y="3" width="234" height="146" rx="13" fill="url(#gloss)"/>
+    <circle cx="12" cy="12" r="3.2" fill="#1f1d1a"/>
+    <path d="M10.2 12h3.6" stroke="#33302c" stroke-width="1"/>
+    <circle cx="228" cy="12" r="3.2" fill="#1f1d1a"/>
+    <path d="M226.2 12h3.6" stroke="#33302c" stroke-width="1"/>
+    <circle cx="12" cy="140" r="3.2" fill="#1f1d1a"/>
+    <path d="M10.2 140h3.6" stroke="#33302c" stroke-width="1"/>
+    <circle cx="228" cy="140" r="3.2" fill="#1f1d1a"/>
+    <path d="M226.2 140h3.6" stroke="#33302c" stroke-width="1"/>
+    <!-- The label: two bands of colour and a line to write on. -->
+    <g clip-path="url(#label)">
+      <rect x="18" y="14" width="204" height="84" fill="#f7efe0"/>
+      <rect x="18" y="72" width="204" height="9" fill="#e8572a"/>
+      <rect x="18" y="81" width="204" height="9" fill="#f2a93b"/>
+      <path d="M30 30H210" stroke="#4a3a2e" stroke-opacity="0.25" stroke-width="1"/>
+      <rect x="30" y="19" width="42" height="7" rx="2" fill="#4a3a2e" fill-opacity="0.8"/>
+      <rect x="194" y="19" width="16" height="7" rx="2" fill="#4a3a2e" fill-opacity="0.55"/>
+    </g>
+    <!-- The window, with the tape between the reels. -->
+    <rect x="56" y="40" width="128" height="40" rx="20" fill="#191715"/>
+    <path d="M88 60h64" stroke="#4a3a2e" stroke-width="22"/>
+    <circle cx="88" cy="60" r="17" fill="#4a3a2e"/>
+    <circle cx="88" cy="60" r="9" fill="#f7efe0"/>
+    <circle cx="88" cy="60" r="4.5" fill="#191715"/>
+    <rect x="86.8" y="51.6" width="2.4" height="3.6" rx="0.6" fill="#191715" transform="rotate(0 88 60)"/>
+    <rect x="86.8" y="51.6" width="2.4" height="3.6" rx="0.6" fill="#191715" transform="rotate(60 88 60)"/>
+    <rect x="86.8" y="51.6" width="2.4" height="3.6" rx="0.6" fill="#191715" transform="rotate(120 88 60)"/>
+    <rect x="86.8" y="51.6" width="2.4" height="3.6" rx="0.6" fill="#191715" transform="rotate(180 88 60)"/>
+    <rect x="86.8" y="51.6" width="2.4" height="3.6" rx="0.6" fill="#191715" transform="rotate(240 88 60)"/>
+    <rect x="86.8" y="51.6" width="2.4" height="3.6" rx="0.6" fill="#191715" transform="rotate(300 88 60)"/>
+    <circle cx="152" cy="60" r="13" fill="#4a3a2e"/>
+    <circle cx="152" cy="60" r="9" fill="#f7efe0"/>
+    <circle cx="152" cy="60" r="4.5" fill="#191715"/>
+    <rect x="150.8" y="51.6" width="2.4" height="3.6" rx="0.6" fill="#191715" transform="rotate(0 152 60)"/>
+    <rect x="150.8" y="51.6" width="2.4" height="3.6" rx="0.6" fill="#191715" transform="rotate(60 152 60)"/>
+    <rect x="150.8" y="51.6" width="2.4" height="3.6" rx="0.6" fill="#191715" transform="rotate(120 152 60)"/>
+    <rect x="150.8" y="51.6" width="2.4" height="3.6" rx="0.6" fill="#191715" transform="rotate(180 152 60)"/>
+    <rect x="150.8" y="51.6" width="2.4" height="3.6" rx="0.6" fill="#191715" transform="rotate(240 152 60)"/>
+    <rect x="150.8" y="51.6" width="2.4" height="3.6" rx="0.6" fill="#191715" transform="rotate(300 152 60)"/>
+    <!-- The bottom, where the heads touch the tape. -->
+    <path d="M58 149 L70 118 H170 L182 149 Z" fill="#1f1d1a" opacity="0.55"/>
+    <circle cx="94" cy="134" r="3.5" fill="#191715"/>
+    <circle cx="120" cy="134" r="5" fill="#191715"/>
+    <circle cx="146" cy="134" r="3.5" fill="#191715"/>
+  </g>
+  </g>
+</svg>

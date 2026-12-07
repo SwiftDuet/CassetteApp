@@ -1,0 +1,20 @@
+{
+  "name": "cassette-app-frontend",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "The page of CassetteApp's windows, in Svelte and TypeScript. The executable carries it in a cassette.",
+  "scripts": {
+    "dev": "vite",
+    "check": "svelte-check --tsconfig ./tsconfig.json",
+    "build": "svelte-check --tsconfig ./tsconfig.json && vite build"
+  },
+  "devDependencies": {
+    "@sveltejs/vite-plugin-svelte": "^7.3.2",
+    "@tsconfig/svelte": "^5.0.9",
+    "svelte": "^5.59.2",
+    "svelte-check": "^4.7.9",
+    "typescript": "^6.0.3",
+    "vite": "^8.4.0"
+  }
+}

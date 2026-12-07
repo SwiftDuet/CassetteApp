@@ -1,0 +1,155 @@
+/* The colours, type and shapes that every part of the page uses, in a light and a dark scheme. */
+
+:root {
+  --font: -apple-system, BlinkMacSystemFont, "Segoe UI Variable", "Segoe UI", system-ui, sans-serif;
+  --mono: ui-monospace, "SF Mono", "Cascadia Code", Menlo, Consolas, monospace;
+
+  --bg: #f6f3ee;
+  --bg-deep: #ece7df;
+  --surface: #fffdfa;
+  --surface-raised: #ffffff;
+  --line: rgb(60 40 20 / 0.1);
+  --line-strong: rgb(60 40 20 / 0.18);
+  --text: #2a2420;
+  --text-soft: #6f655c;
+  --text-faint: #a0958a;
+
+  --accent: #e8572a;
+  --accent-soft: rgb(232 87 42 / 0.12);
+  --accent-text: #c4441c;
+  --amber: #f2a93b;
+  --teal: #2a9d8f;
+  --danger: #d1453b;
+
+  --shell: #33302c;
+  --shell-edge: #1f1d1a;
+  --label: #f7efe0;
+  --tape: #4a3a2e;
+  --window: #191715;
+
+  --radius: 12px;
+  --radius-small: 8px;
+  --shadow: 0 1px 2px rgb(40 25 10 / 0.06), 0 8px 24px rgb(40 25 10 / 0.08);
+  --shadow-lifted: 0 2px 4px rgb(40 25 10 / 0.08), 0 18px 48px rgb(40 25 10 / 0.16);
+  --focus: 0 0 0 3px rgb(232 87 42 / 0.35);
+
+  color-scheme: light dark;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #171513;
+    --bg-deep: #100f0d;
+    --surface: #1f1c1a;
+    --surface-raised: #282421;
+    --line: rgb(255 240 220 / 0.08);
+    --line-strong: rgb(255 240 220 / 0.15);
+    --text: #f1ebe3;
+    --text-soft: #b3a99e;
+    --text-faint: #7b7168;
+
+    --accent: #ff7a45;
+    --accent-soft: rgb(255 122 69 / 0.14);
+    --accent-text: #ff9466;
+
+    --shell: #3d3935;
+    --shell-edge: #0c0b0a;
+    --label: #efe4d0;
+
+    --shadow: 0 1px 2px rgb(0 0 0 / 0.3), 0 8px 24px rgb(0 0 0 / 0.3);
+    --shadow-lifted: 0 2px 4px rgb(0 0 0 / 0.4), 0 18px 48px rgb(0 0 0 / 0.5);
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#app {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  font: 13px/1.45 var(--font);
+  color: var(--text);
+  background: var(--bg);
+  -webkit-font-smoothing: antialiased;
+  overflow: hidden;
+  /* The window is an application, not a document: text is chosen only where it's content. */
+  user-select: none;
+  -webkit-user-select: none;
+  cursor: default;
+}
+
+button {
+  font: inherit;
+  color: inherit;
+}
+
+:focus-visible {
+  outline: none;
+  box-shadow: var(--focus);
+}
+
+/* A button of the toolbar or of a card. */
+.button {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  height: 30px;
+  padding: 0 12px;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-small);
+  background: var(--surface-raised);
+  font-weight: 500;
+  white-space: nowrap;
+  transition: background 0.15s, border-color 0.15s, transform 0.1s;
+}
+
+.button:hover {
+  background: var(--bg-deep);
+}
+
+.button:active {
+  transform: translateY(1px);
+}
+
+.button.primary {
+  border-color: transparent;
+  background: var(--accent);
+  color: white;
+  box-shadow: 0 1px 2px rgb(232 87 42 / 0.4);
+}
+
+.button.primary:hover {
+  background: color-mix(in srgb, var(--accent) 88%, black);
+}
+
+.button svg {
+  width: 15px;
+  height: 15px;
+  flex: none;
+}
+
+kbd {
+  font: 500 11px var(--font);
+  color: var(--text-faint);
+  padding: 1px 5px;
+  border: 1px solid var(--line-strong);
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--line-strong);
+  border: 3px solid transparent;
+  border-radius: 10px;
+  background-clip: padding-box;
+}
