@@ -32,7 +32,7 @@ final class AppDelegate: DesktopDelegate, CassetteWindowDelegate {
     func menuBar(for window: CassetteWindow) -> MenuBar {
         MenuBar {
             Menu.application
-            Menu("&File") {
+            Menu(Desktop.shared.standardTexts.fileMenu) {
                 MenuItem("&New Cassette…", shortcut: "n") { window.create() }
                 MenuItem("&Open…", shortcut: "o") { window.open() }
                 MenuItem.separator
