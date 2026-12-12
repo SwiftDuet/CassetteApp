@@ -32,7 +32,7 @@ let package = Package(
             ]
         ),
         // The application, which shows the cassette, or Vite's development server with `HotReloadable`.
-        // The application's identity, which sdbundler writes into AppIdentity.swift as Distribute.yaml's profile says.
+        // The application's identity, which sd-cli bundle writes into AppIdentity.swift as Distribute.yaml's profile says.
         .target(name: "SDBundlerMailbox"),
         .executableTarget(
             name: "CassetteApp",

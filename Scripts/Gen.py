@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Runs sdgen once, which generates the TypeScript of the window from its Swift declarations."""
+"""Runs sd-cli generate once, which generates the TypeScript of the window from its Swift declarations."""
 
 import subprocess
 import sys
@@ -7,4 +7,4 @@ from pathlib import Path
 
 root = Path(__file__).resolve().parent.parent
 
-sys.exit(subprocess.run(["sdgen", "Sources/CassetteApp", "-e", "ts", "-r", "."], cwd=root).returncode)
+sys.exit(subprocess.run(["sd-cli", "generate", "Sources/CassetteApp", "-e", "ts", "-r", "."], cwd=root).returncode)
