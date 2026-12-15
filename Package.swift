@@ -19,7 +19,7 @@ let package = Package(
         ),
     ],
     dependencies: [
-        .package(url: "https://github.com/SwiftDuet/SwiftDuet.git", branch: "main"),
+        .package(url: "https://github.com/SwiftDuet/SwiftDuet.git", from: "1.0.0"),
     ],
     targets: [
         // The cassette target: `Main.cassette`, the frontend of `FrontendSource` as `Scripts/BuildFrontend.py` builds it
