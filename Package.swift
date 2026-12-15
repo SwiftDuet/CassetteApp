@@ -40,6 +40,7 @@ let package = Package(
                 "SDBundlerMailbox",
                 .product(name: "SwiftDuet", package: "SwiftDuet"),
                 .product(name: "Cassette", package: "SwiftDuet"),
+                .product(name: "CassettePacking", package: "SwiftDuet"),
                 "FrontendCassette",
             ],
             swiftSettings: swiftSettings
@@ -49,6 +50,7 @@ let package = Package(
             dependencies: [
                 "CassetteApp",
                 .product(name: "Cassette", package: "SwiftDuet"),
+                .product(name: "CassettePacking", package: "SwiftDuet"),
             ],
             swiftSettings: swiftSettings
         ),

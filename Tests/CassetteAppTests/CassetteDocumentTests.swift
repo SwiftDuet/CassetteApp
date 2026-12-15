@@ -1,5 +1,6 @@
 @testable import CassetteApp
 import Cassette
+import CassettePacking
 import Foundation
 import Testing
 
