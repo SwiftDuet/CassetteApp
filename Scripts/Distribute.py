@@ -15,7 +15,7 @@ from pathlib import Path
 
 root = Path(__file__).resolve().parent.parent
 pack = [
-    "sd-cli", "cassette", "pack", "Sources/Frontend",
+    "swift", "run", "sd-cli", "cassette", "pack", "Sources/Frontend",
     "--output", "Sources/FrontendCassette/Main.cassette", "--c-source", "--name", "Main",
 ]  # fmt: skip
 formats = {"MacOSAppBundle": "Darwin", "WindowsExeFolder": "Windows", "LinuxElfFolder": "Linux"}
@@ -66,4 +66,5 @@ for command in (
 ):
     if subprocess.run(command, cwd=root).returncode != 0:
         sys.exit(1)
-sys.exit(subprocess.run(["sd-cli", "bundle", "-p", profile, "-o", "Distributables", "--force"], cwd=root).returncode)
+bundle = ["swift", "run", "sd-cli", "bundle", "-p", profile, "-o", "Distributables", "--force"]
+sys.exit(subprocess.run(bundle, cwd=root).returncode)

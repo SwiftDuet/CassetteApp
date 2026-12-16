@@ -8,7 +8,7 @@ from pathlib import Path
 
 root = Path(__file__).resolve().parent.parent
 pack = [
-    "sd-cli", "cassette", "pack", "Sources/Frontend",
+    "swift", "run", "sd-cli", "cassette", "pack", "Sources/Frontend",
     "--output", "Sources/FrontendCassette/Main.cassette", "--c-source", "--name", "Main",
 ]  # fmt: skip
 

@@ -15,7 +15,8 @@ root = Path(__file__).resolve().parent.parent
 source = root / "FrontendSource"
 npm = shutil.which("npm")
 
-if subprocess.run(["sd-cli", "generate", "Sources/CassetteApp", "-e", "ts", "-r", "."], cwd=root).returncode != 0:
+generate = ["swift", "run", "sd-cli", "generate", "Sources/CassetteApp", "-e", "ts", "-r", "."]
+if subprocess.run(generate, cwd=root).returncode != 0:
     sys.exit(1)
 if not (source / "node_modules").is_dir() and subprocess.run([npm, "ci"], cwd=source).returncode != 0:
     sys.exit(1)
